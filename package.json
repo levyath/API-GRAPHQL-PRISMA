@@ -1,0 +1,25 @@
+{
+  "name": "graphql",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "db:update": "npx prisma migrate dev --name auto && npx prisma generate",
+    "db:seed": "npx tsx prisma/seed.ts",
+    "start": "npm run compile && node ./dist/index.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.1",
+    "prisma": "^6.15.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "keywords": [],
+  "dependencies": {
+    "@apollo/server": "^5.0.0",
+    "@prisma/client": "^6.15.0"
+  }
+}
